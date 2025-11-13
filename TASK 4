@@ -1,0 +1,5 @@
+Git is an open-source, distributed version control system.
+ It allows developers to track changes in source code during software development
+ facilitating collaboration and preventing conflicts when multiple people work on the same project.
+Git enables users to revert to previous versions of files
+branch off to work on new features independently, and merge changes back into the main codebase.
